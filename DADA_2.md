@@ -1418,43 +1418,37 @@ ord.nmds.bray <- ordinate(ps.prop, method="NMDS", distance="bray")
 ```
 
     ## Run 0 stress 0.08043117 
-    ## Run 1 stress 0.0947711 
-    ## Run 2 stress 0.08043117 
-    ## ... Procrustes: rmse 2.3634e-06  max resid 7.250379e-06 
-    ## ... Similar to previous best
-    ## Run 3 stress 0.08076341 
-    ## ... Procrustes: rmse 0.01056525  max resid 0.03252816 
-    ## Run 4 stress 0.08076337 
-    ## ... Procrustes: rmse 0.01050682  max resid 0.03233701 
-    ## Run 5 stress 0.1010633 
-    ## Run 6 stress 0.08043117 
-    ## ... New best solution
-    ## ... Procrustes: rmse 3.425505e-06  max resid 8.509785e-06 
-    ## ... Similar to previous best
-    ## Run 7 stress 0.08043117 
-    ## ... Procrustes: rmse 5.223432e-06  max resid 1.370256e-05 
-    ## ... Similar to previous best
-    ## Run 8 stress 0.09477204 
-    ## Run 9 stress 0.08616061 
-    ## Run 10 stress 0.08076342 
-    ## ... Procrustes: rmse 0.01059089  max resid 0.03260887 
-    ## Run 11 stress 0.08076337 
-    ## ... Procrustes: rmse 0.01050198  max resid 0.03231896 
+    ## Run 1 stress 0.08616061 
+    ## Run 2 stress 0.09477093 
+    ## Run 3 stress 0.08076339 
+    ## ... Procrustes: rmse 0.01054945  max resid 0.0324761 
+    ## Run 4 stress 0.09477232 
+    ## Run 5 stress 0.1336964 
+    ## Run 6 stress 0.08076337 
+    ## ... Procrustes: rmse 0.01047406  max resid 0.03222783 
+    ## Run 7 stress 0.1336964 
+    ## Run 8 stress 0.08616061 
+    ## Run 9 stress 0.09477225 
+    ## Run 10 stress 0.08076336 
+    ## ... Procrustes: rmse 0.01045171  max resid 0.03215704 
+    ## Run 11 stress 0.1212044 
     ## Run 12 stress 0.08076337 
-    ## ... Procrustes: rmse 0.01050426  max resid 0.03232656 
-    ## Run 13 stress 0.1212044 
-    ## Run 14 stress 0.135814 
-    ## Run 15 stress 0.08076339 
-    ## ... Procrustes: rmse 0.01055262  max resid 0.03248401 
-    ## Run 16 stress 0.08076336 
-    ## ... Procrustes: rmse 0.01049098  max resid 0.03228311 
-    ## Run 17 stress 0.08076336 
-    ## ... Procrustes: rmse 0.01048522  max resid 0.0322653 
-    ## Run 18 stress 0.08076337 
-    ## ... Procrustes: rmse 0.01049517  max resid 0.03229684 
-    ## Run 19 stress 0.1212044 
-    ## Run 20 stress 0.1336964 
-    ## *** Best solution repeated 2 times
+    ## ... Procrustes: rmse 0.01051705  max resid 0.03237034 
+    ## Run 13 stress 0.1297739 
+    ## Run 14 stress 0.1010631 
+    ## Run 15 stress 0.1228545 
+    ## Run 16 stress 0.08076337 
+    ## ... Procrustes: rmse 0.01050452  max resid 0.03232947 
+    ## Run 17 stress 0.1334791 
+    ## Run 18 stress 0.08076336 
+    ## ... Procrustes: rmse 0.01048431  max resid 0.03226289 
+    ## Run 19 stress 0.08076336 
+    ## ... Procrustes: rmse 0.01044789  max resid 0.03214452 
+    ## Run 20 stress 0.08076336 
+    ## ... Procrustes: rmse 0.01048152  max resid 0.03225434 
+    ## *** Best solution was not repeated -- monoMDS stopping criteria:
+    ##     16: stress ratio > sratmax
+    ##      4: scale factor of the gradient < sfgrmin
 
 ### Commentaires
 
